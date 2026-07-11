@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scam Awareness Quiz</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="container">
+
+        <h1>📝 Scam Awareness Quiz</h1>
+
+        <p>Test your knowledge about common online scams.</p>
+
+    </div>
+
+</header>
+
+<section class="quiz-container">
+
+<form id="quizForm">
+
+<div class="question">
+
+<h3>1. You receive an SMS saying your bank account will be suspended unless you click a link immediately. What should you do?</h3>
+
+<label><input type="radio" name="q1" value="0"> Click the link immediately.</label>
+
+<label><input type="radio" name="q1" value="1"> Ignore it and verify through the bank's official website.</label>
+
+</div>
+
+<div class="question">
+
+<h3>2. Someone asks for your One-Time Password (OTP). What should you do?</h3>
+
+<label><input type="radio" name="q2" value="0"> Share it if they claim to be from the bank.</label>
+
+<label><input type="radio" name="q2" value="1"> Never share your OTP with anyone.</label>
+
+</div>
+
+<div class="question">
+
+<h3>3. Which of the following is a common phishing sign?</h3>
+
+<label><input type="radio" name="q3" value="1"> Urgent requests asking you to click unknown links.</label>
+
+<label><input type="radio" name="q3" value="0"> Emails from verified official addresses.</label>
+
+</div>
+
+<div class="question">
+
+<h3>4. A stranger promises you guaranteed investment profits with zero risk. What is this likely to be?</h3>
+
+<label><input type="radio" name="q4" value="1"> An investment scam.</label>
+
+<label><input type="radio" name="q4" value="0"> A safe investment opportunity.</label>
+
+</div>
+
+<div class="question">
+
+<h3>5. Which password is the strongest?</h3>
+
+<label><input type="radio" name="q5" value="0"> password123</label>
+
+<label><input type="radio" name="q5" value="1"> G7!xP2@Lm#91</label>
+
+</div>
+
+<div class="question">
+
+<h3>6. You receive a Telegram job offer promising $500 a day for easy work. What should you do?</h3>
+
+<label><input type="radio" name="q6" value="1"> Research the company before responding.</label>
+
+<label><input type="radio" name="q6" value="0"> Accept the job immediately.</label>
+
+</div>
+
+<div class="question">
+
+<h3>7. What is the safest action when you receive a suspicious message?</h3>
+
+<label><input type="radio" name="q7" value="1"> Verify the sender before taking action.</label>
+
+<label><input type="radio" name="q7" value="0"> Reply immediately.</label>
+
+</div>
+
+<div style="text-align:center; margin-top:40px;">
+
+<button type="button" class="button submit-btn" onclick="checkQuiz()">
+
+Submit Quiz
+
+</button>
+
+</div>
+
+</form>
+
+<div class="result" id="result">
+
+<h2 id="score"></h2>
+
+<p id="feedback"></p>
+
+<br>
+
+<a href="homepage.html" class="button">
+
+⬅ Back to Home
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 SuperNova AI | Scam Awareness Quiz
+
+</p>
+
+</footer>
+
+<script src="quiz.js"></script>
+
+</body>
+
+</html>
